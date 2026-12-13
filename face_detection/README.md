@@ -1,6 +1,6 @@
 # inside_face Pipeline
 
-This directory contains the supported face-detection pipeline for the workspace. The package is `inside_face`, and it is the most structured part of the repository.
+This directory contains the primary face-detection example for the workspace. The package is `inside_face`. Older scripts and their optional dependencies are listed separately in the [repository overview](../README.md).
 
 ## Layout
 
@@ -12,10 +12,10 @@ This directory contains the supported face-detection pipeline for the workspace.
 
 ## Dependencies
 
-Install the supported dependencies from the repository root:
+From the repository root, install the core dependencies in a virtual environment:
 
 ```bash
-python3 -m pip install -r ../requirements.txt
+python3 -m pip install -r requirements.txt
 ```
 
 ## Run
